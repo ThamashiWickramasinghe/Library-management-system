@@ -106,8 +106,8 @@ The Library Management System provides a complete solution for managing books, u
 
 ## 🛠 Technology Stack
 - **Frontend:** HTML, CSS, JavaScript  
-- **Backend:** PHP / Java / Your backend technology  
-- **Database:** MySQL / PostgreSQL  
+- **Backend:** PHP
+- **Database:** MySQL
 - **Security:** Authentication & Role-Based Access Control  
 
 ---

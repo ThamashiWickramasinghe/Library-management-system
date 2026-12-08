@@ -1,11 +1,5 @@
 # 📚 Library Management System
 
-A role-based **Library Management System** designed to simplify and automate library operations for librarians, students and staff. The system ensures secure access, efficient book handling, and an improved user experience through a centralized digital platform.
-
----
-
-# 📚 Library Management System
-
 A **role-based Library Management System** designed to simplify and automate library operations for librarians, students and staff. The system ensures secure access, efficient book handling, and an improved user experience through a centralized digital platform.
 
 ---
